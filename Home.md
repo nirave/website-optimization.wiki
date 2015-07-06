@@ -2,7 +2,7 @@
 
 This website optimization repository is the fourth project of the Udacity's Front-End Web Developer Nanodegree program.
 
-The purpose of this project was to optimize performance for a sample website
+The purpose of this project was to optimize performance for a sample website.
 
 ## Origins
 
