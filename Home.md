@@ -25,9 +25,10 @@ You will optimize a provided website with a number of optimization- and performa
 
 ## About the Front-End Web Developer Nanodegree
 
-The Front-End Web Developer Nanodegree from Udacity is a paid certificate that requires the completion of 6 projects and also include 4 career optional projects:  
+The Front-End Web Developer Nanodegree from Udacity is a paid certificate that requires the completion of 6 projects and also includes 4 career optional projects:  
 
-The courses used in the project are:  
+The courses used in the project are:
+  
 Intro Project: Hello World:  
 [Intro to HTML and CSS](https://www.udacity.com/course/viewer#!/c-ud304-nd)  
 
