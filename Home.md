@@ -12,6 +12,16 @@ https://github.com/udacity/frontend-nanodegree-mobile-portfolio
 ## Courses
 
 This is based on two courses from Udacity:
+[Website Performance Optimization](https://www.udacity.com/course/viewer#!/c-ud884-nd)
+[Browser Rendering Optimization](https://www.udacity.com/course/viewer#!/c-ud860-nd)
+
+Also, see the README.md for more resources
+
+## Project
+
+Purpose of the Project, according to Udacity:
+
+You will optimize a provided website with a number of optimization- and performance-related issues so that it achieves a target PageSpeed score and runs at 60 frames per second.
 
 ## About the Front-End Web Developer Nanodegree
 
